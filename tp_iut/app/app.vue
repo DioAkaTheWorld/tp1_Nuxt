@@ -7,7 +7,7 @@
         <NuxtLink to="/salut">Page Salut</NuxtLink>
       </nav>
     </header>
-    <img src="../public/assets/logo.jpg" alt="Logo">
+    <img src="/assets/logo.jpg" alt="Logo">
     <main class="content">
       <NuxtPage />
     </main>
@@ -15,3 +15,10 @@
 </template>
 <script setup lang="ts">
 </script>
+
+<style scoped>
+.app-container img {
+max-width: 200px;
+margin: 20px auto;
+}
+</style>
